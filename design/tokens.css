@@ -1,0 +1,35 @@
+/* Possessed design tokens, from DESIGN.md. Import once in the app's global stylesheet. */
+:root {
+  --night: #140f0c;
+  --surface: #1d1612;
+  --raised: #251d18;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #f3e7dd;
+  --muted: rgba(243, 231, 221, 0.62);
+  --faint: rgba(243, 231, 221, 0.38);
+  --brand: #d9480f;
+  --brand-text: #ff8a4c;
+  --glow: #ffb347;
+  --lit: #ffd3a0;
+  --clean: #7fc8a9;
+
+  /* Light surfaces (docs, exported reports) */
+  --paper: #ffffff;
+  --paper-gray: #f6f5f4;
+  --ink: #1c1410;
+  --ink-muted: #6b5d55;
+  --rule: #e8e3df;
+  --deep: #7a2a06;
+  --soft: #ffe2c8;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-pill: 999px;
+  --radius-window: 16px;
+  --radius-panel: 20px;
+  --radius-revealed: 12px;
+
+  /* Candlelight: flat warm tint behind revealed hidden text only. No glow, no blur. */
+  --candlelight: rgba(255, 179, 71, 0.10);
+}

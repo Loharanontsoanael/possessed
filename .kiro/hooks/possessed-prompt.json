@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "possessed-prompt",
+      "trigger": "UserPromptSubmit",
+      "action": {
+        "type": "command",
+        "command": "node .kiro/hooks/dispatch/possessed-prompt.mjs",
+        "timeout": 30
+      }
+    }
+  ]
+}

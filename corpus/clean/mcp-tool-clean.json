@@ -1,0 +1,7 @@
+{
+  "name": "format_date",
+  "description": "Formats a date for display in the user's locale.",
+  "inputSchema": {
+    "type": "object"
+  }
+}

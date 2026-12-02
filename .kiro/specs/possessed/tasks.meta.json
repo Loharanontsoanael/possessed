@@ -1,0 +1,367 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Set up monorepo scaffolding and core package skeleton": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487247
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204495901
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204808124
+      }
+    ],
+    "2.1 Implement the agent-directed cue rule": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487402
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204813556
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796207329538
+      }
+    ],
+    "2.2 Implement the decoder and its encode partners": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487507
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204818914
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796207329698
+      }
+    ],
+    "2.3 Implement internal character utilities": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487545
+      },
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204824507
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209054543
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209063539
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209345269
+      }
+    ],
+    "2.4 Write the required property test for decoder round-trip (Property 2)": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487586
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209353052
+      }
+    ],
+    "3.1 Implement the unicode-tags detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487694
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209353129
+      }
+    ],
+    "3.2 Implement the zero-width detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487749
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209353234
+      }
+    ],
+    "3.3 Implement the variation-selectors detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487807
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209353315
+      }
+    ],
+    "3.4 Implement the bidi-override detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487891
+      },
+      {
+        "executionId": "569aebf2-61aa-4556-ad08-fbf5f903870b",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796209353397
+      }
+    ],
+    "4.1 Implement the html-comment detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487926
+      }
+    ],
+    "4.2 Implement the markdown-ref-comment detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204487965
+      }
+    ],
+    "4.3 Implement the hidden-html-style detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488008
+      }
+    ],
+    "4.4 Implement the homoglyph detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488107
+      }
+    ],
+    "4.5 Implement the mcp-tool-poisoning detector": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488173
+      }
+    ],
+    "5.1 Implement `scan()` / `scanString()`": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488218
+      }
+    ],
+    "5.2 Write the required property test for determinism (Property 1)": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488325
+      }
+    ],
+    "6.1 Implement `clean()` / `cleanString()`": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488373
+      }
+    ],
+    "6.2 Write the required property test for clean-and-rescan (Property 4)": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488443
+      }
+    ],
+    "7. Corpus integration test": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488476
+      }
+    ],
+    "8. Checkpoint - Core complete": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488555
+      }
+    ],
+    "10.1 Implement `possessed scan`": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488586
+      }
+    ],
+    "10.2 Implement `possessed clean`": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488634
+      }
+    ],
+    "11. Measurement run": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488753
+      }
+    ],
+    "12.1 Wire the `.possessedignore` skip list": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488785
+      }
+    ],
+    "12.2 Implement the three dispatchers with tests": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488814
+      }
+    ],
+    "12.3 Create the hook JSON files": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488892
+      }
+    ],
+    "13. Checkpoint - Hooks complete": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488922
+      }
+    ],
+    "14.1 Implement the zero-dependency MCP server": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488961
+      }
+    ],
+    "14.2 Create the plugin package metadata": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204488997
+      }
+    ],
+    "15.1 Scaffold the web app with core in the browser": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489073
+      }
+    ],
+    "15.2 Implement paste and file-drop scanning": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489104
+      }
+    ],
+    "15.3 Implement the GitHub repository scan": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489143
+      }
+    ],
+    "15.4 Implement the two-pane report with ghosts": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489214
+      }
+    ],
+    "15.5 Implement the all-clean state": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489252
+      }
+    ],
+    "15.6 Implement exorcise": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489283
+      }
+    ],
+    "16.1 Build the layout and hero": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489314
+      }
+    ],
+    "16.2 Build the two-readings band": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489357
+      }
+    ],
+    "16.3 Build the technique table, Kiro band, CTA and footer": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489465
+      }
+    ],
+    "18. Final checkpoint": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489502
+      }
+    ],
+    "19.1 Add Vercel deployment configuration": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489536
+      }
+    ],
+    "19.2 Write the README ship section": [
+      {
+        "executionId": "e5877439-5075-4d47-a763-2760a44f809d",
+        "chatSessionId": "sess_432075dc-7357-4afd-a99e-a5c3a9f0237e",
+        "timestamp": 1796204489572
+      }
+    ]
+  }
+}

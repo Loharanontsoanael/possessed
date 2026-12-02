@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Possessed">
+  <path d="M16 3c-5.8 0-10 4.3-10 10v15l3.3-2.4 3.4 2.4 3.3-2.4 3.3 2.4 3.4-2.4L26 28V13c0-5.7-4.2-10-10-10z" fill="#f3e7dd"/>
+  <circle cx="12.5" cy="13" r="1.9" fill="#ffb347"/>
+  <circle cx="19.5" cy="13" r="1.9" fill="#ffb347"/>
+</svg>

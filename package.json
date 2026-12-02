@@ -1,0 +1,24 @@
+{
+  "name": "possessed",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/cli",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "npm run build -w packages/core",
+    "test": "vitest --run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "fast-check": "^4.1.1",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}
